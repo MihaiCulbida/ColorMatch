@@ -36,4 +36,4 @@ Records are saved locally in the browser using `localStorage`. They are never se
 
 ---
 
-Live at [color-match-colorgame.vercel.app](https://color-match-colorgame.vercel.app)
+Live at [color-matchly.vercel.app](https://color-matchly.vercel.app)
